@@ -8,6 +8,7 @@
 - **Puruṣārthas** – Balance dharma, artha, kāma and mokṣa.
 - **Sthitaprajña** (Gītā) – Stay steady in success and failure alike.
 - **Yogaḥ karmasu kauśalam** (Gītā) – Excellence in action is itself yoga.
+- **Lift yourself by yourself** (Gītā 6.5–6) – No one else can raise you; a disciplined mind is your best friend, an unruly one your worst enemy.
 
 ## Stoic
 - **Dichotomy of control** (Epictetus) – Act on what is yours; accept what isn't.
