@@ -1,0 +1,28 @@
+# Planning, focus and time
+
+- **Eisenhower matrix** – Urgent/important grid: do, schedule, delegate, drop.
+- **Quadrant II** (Covey, 7 Habits) – Protect time for important-not-urgent work.
+- **25/5 rule** (attributed to Buffett) – Pick top 5 of 25 goals; actively avoid the rest.
+- **The ONE Thing** (Gary Keller) – What one action makes everything else easier or unnecessary?
+- **80/20 rule** (Pareto) – Which 20% of effort gives 80% of results?
+- **Essentialism** (Greg McKeown) – Fewer things, done better; say no by default.
+- **Begin with the end in mind** (Covey) – Define the finished outcome first.
+- **SMART goals** – Specific, Measurable, Achievable, Relevant, Time-bound.
+- **OKRs** (Intel, Google) – One ambitious Objective, 3–5 measurable Key Results.
+- **12-week year** (Moran & Lennington) – Plan in 12-week sprints with a weekly score.
+- **Backward planning** – Start from the deadline and work back to today's step.
+- **Systems over goals** (James Clear) – Turn each goal into a repeatable daily system.
+- **Eat the frog** (Brian Tracy) – Hardest important task first.
+- **Ivy Lee method** – Each evening, list 6 tasks for tomorrow in order; do them in order.
+- **Time blocking / timeboxing** – Give every task a calendar slot.
+- **Deep work** (Cal Newport) – Long, protected, distraction-free blocks; shutdown ritual at day's end.
+- **Pomodoro** (Cirillo) – 25 minutes focus, 5 minutes break; longer break after four.
+- **Parkinson's law** – Work fills the time given; set short deadlines.
+- **Two-minute rule** (David Allen) – If it takes under 2 minutes, do it now.
+- **GTD capture + weekly review** (David Allen) – One trusted inbox for everything; review weekly.
+- **Kanban / WIP limits** – Visualise work as To do / Doing / Done; limit what's in progress.
+- **Done beats perfect / MVP** – Ship version 1, then improve.
+- **Batching** – Group similar small tasks into one block.
+- **Energy management** (Loehr & Schwartz) – Match hard tasks to peak-energy hours.
+- **Planning fallacy buffer** (Kahneman) – Add 30–50% to time estimates.
+- **Not-to-do list** – Write what you will stop doing.

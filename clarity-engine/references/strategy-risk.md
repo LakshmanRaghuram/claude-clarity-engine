@@ -1,0 +1,22 @@
+# Strategy, business, risk and money
+
+- **Pre-mortem** (Gary Klein) – Imagine it failed; list why; fix those first.
+- **After-action review** (US Army) – What was supposed to happen, what happened, why, what next time.
+- **OODA loop** (John Boyd) – Observe, Orient, Decide, Act — faster than the situation changes.
+- **Barbell strategy** (Nassim Taleb) – Mostly safe, a little high-upside risk; avoid the risky middle.
+- **Antifragility** (Taleb) – Design so shocks make you stronger (multiple income streams, small bets).
+- **Margin of safety** (Benjamin Graham) – Leave room for error in money, time and capacity.
+- **SWOT** – Strengths, Weaknesses, Opportunities, Threats.
+- **Jobs to be done** (Clayton Christensen) – What job is the customer "hiring" this product for?
+- **Value proposition canvas** (Osterwalder) – Customer pains and gains vs your pain relievers and gain creators.
+- **Lean startup: build–measure–learn** (Eric Ries) – Smallest test, measure, learn, repeat.
+- **Blue ocean** (Kim & Mauborgne) – Create uncontested space instead of fighting rivals.
+- **Moats** (Buffett) – What makes this hard to copy?
+- **Cynefin** (Dave Snowden) – Clear, complicated, complex or chaotic? Act accordingly.
+- **Sun Tzu: win without fighting** – Choose battles where you already have the advantage.
+- **Compounding** – Small consistent gains (money, skills, audience) grow exponentially.
+- **Pay yourself first** – Save before spending.
+- **Emergency fund** – Several months of expenses before risky bets.
+- **Diversification** – Don't put everything into one asset, client or channel.
+- **Pareto customers** – Serve the 20% of customers who bring 80% of value best.
+- **Red team** – Have someone attack the plan on purpose.

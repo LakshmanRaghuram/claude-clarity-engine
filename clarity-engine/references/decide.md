@@ -1,0 +1,23 @@
+# Deciding
+
+- **First principles** (Aristotle, Musk) – What is actually true, ignoring convention? Rebuild from there.
+- **Inversion** (Jacobi, Munger) – What would guarantee failure? Avoid exactly that.
+- **Second-order thinking** (Howard Marks) – "And then what?" Look past the first effect.
+- **One-way vs two-way doors** (Bezos) – Reversible: decide fast. Irreversible: slow down.
+- **Regret minimisation** (Bezos) – At 80, which choice will I regret not making?
+- **10/10/10** (Suzy Welch) – How will I feel in 10 minutes, 10 months, 10 years?
+- **Circle of competence** (Buffett) – Inside what I truly know? Act. Outside? Learn or get help.
+- **Hell yes or no** (Derek Sivers) – Not an obvious yes? Then no.
+- **Opportunity cost** – What am I giving up by choosing this?
+- **Expected value** – Probability × payoff for each option; compare.
+- **Weighted decision matrix** – Score options against weighted criteria.
+- **Pros/cons with weights** (Benjamin Franklin's "moral algebra") – Cross out equal-weight pros and cons; see what remains.
+- **Occam's razor** – Prefer the simplest explanation that fits the facts.
+- **Hanlon's razor** – Don't assume malice where a mistake explains it.
+- **Bayesian updating** – Start with a base rate; adjust as evidence arrives.
+- **Base rates / outside view** (Kahneman) – How do similar cases usually turn out?
+- **Steelmanning** – State the strongest version of the opposing view before deciding.
+- **Disagree and commit** – Once decided, commit fully even if you argued otherwise.
+- **Satisficing vs maximising** (Herbert Simon) – For low-stakes choices, "good enough" wins.
+- **Reversible test run** – Can I pilot this cheaply before committing?
+- **Cognitive bias check** – Confirmation, sunk cost, anchoring, overconfidence, recency: which might be at play?
