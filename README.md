@@ -16,6 +16,17 @@ A Claude skill that helps Claude think clearly on any plan, decision, goal, prob
 
 For Claude Code, copy the `clarity-engine` folder into `~/.claude/skills/`.
 
+## Try it
+
+Once it's installed, ask Claude things like:
+
+- "Help me decide between a weekend teaching job and keeping my Saturdays free."
+- "Plan my next 90 days for finishing my thesis."
+- "Why do I keep procrastinating on my book chapter?"
+- "Pre-mortem my launch plan: what could make it fail?"
+
+Claude picks the 2–3 frameworks that fit, ends with a one-line **Lens** note, and runs the balance check on plans. Ask "why this?" to learn the tool it used.
+
 ## Layout
 
 ```
