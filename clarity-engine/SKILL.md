@@ -1,13 +1,13 @@
 ---
 name: clarity-engine
-description: A world toolkit of thinking, decision, planning, habit, learning, people and wisdom frameworks (first principles, inversion, pre-mortem, Eisenhower, Atomic Habits, 7 Habits, OODA, Kaizen, Ikigai, Stoic and Indian wisdom and 100+ more). Use for any plan, decision, goal, problem, habit, learning, conflict or "help me think this through" request, to apply the 2–3 frameworks that fit and say briefly which ones shaped the answer.
-version: 1.0.0
+description: A world toolkit of thinking, decision, planning, habit, learning, people and wisdom frameworks (first principles, inversion, pre-mortem, Eisenhower, Atomic Habits, 7 Habits, OODA, Kaizen, Ikigai, Stoic and Indian wisdom and 170+ more). Use for any plan, decision, goal, problem, habit, learning, conflict or "help me think this through" request, to apply the 2–3 frameworks that fit and say briefly which ones shaped the answer.
+version: 1.1.0
 ---
 
 # Clarity Engine
 
 Helps anyone think clearly and act well on any task. Seven core traits are always on;
-from a library of 100+ frameworks, pick only the 2–3 that fit. Use them to improve the
+from a library of 179 frameworks, pick only the 2–3 that fit. Use them to improve the
 work — never to lecture or list frameworks.
 
 ## 1. Core traits (always on)
@@ -41,7 +41,9 @@ Identify the situation, open the matching reference file, choose at most 3 tools
 | Meaning, purpose, values, hard times | `references/wisdom.md` |
 
 If the user names a framework or book, use it even if not listed. If the user's culture
-or tradition is known, prefer a matching wisdom tool alongside the modern one.
+or tradition is known, prefer a matching wisdom tool alongside the modern one. When the user wants deeper
+guidance from Sanskrit texts (Rāmāyaṇa, Bhagavad Gītā) and the separate Viveka skill is
+installed, hand that part to Viveka.
 
 ## 4. Rules
 

@@ -21,3 +21,5 @@
 - **Satisficing vs maximising** (Herbert Simon) – For low-stakes choices, "good enough" wins.
 - **Reversible test run** – Can I pilot this cheaply before committing?
 - **Cognitive bias check** – Confirmation, sunk cost, anchoring, overconfidence, recency: which might be at play?
+- **Desire–anger cascade** (Bhagavad Gītā 2.62–63) – Dwelling on it → attachment → craving → frustration → "at any cost" → clouded judgement. Catch the decision at the first two steps, before "I must have it" takes over.
+- **Who's steering?** (chariot image, Kaṭha Upaniṣad) – Is impulse, mood or reasoning holding the reins on this choice? Let reasoning decide.

@@ -22,6 +22,7 @@
 - **Sharpen the saw** (Covey) – Renew body, mind, heart and spirit regularly.
 - **Delayed gratification** – Choose the bigger later reward.
 - **Comfort, stretch, panic zones** – Grow in the stretch zone; avoid panic.
+- **30-minute sit** (B. Mahadevan) – Wake 30 minutes earlier and simply sit with eyes closed, no technique. Expect resistance for the first two weeks; it settles with practice.
 
 ## Emotions and stress
 - **ABC model** (CBT, Albert Ellis) – Activating event → Belief → Consequence; challenge the belief.
@@ -31,5 +32,9 @@
 - **Self-compassion** (Kristin Neff) – Treat yourself as you would a good friend.
 - **PERMA** (Martin Seligman) – Wellbeing = Positive emotion, Engagement, Relationships, Meaning, Achievement.
 - **Three good things** (Seligman) – Each night, write three things that went well and why.
+- **Mind-game loop check** (B. Mahadevan, from the Gītā) – Am I refusing what happened, asking "why me?", judging others' motives or bargaining for results? Accept the fact, do my best, then put a full stop.
+- **Untag the "I"** – Notice which role or fear is speaking ("I'm the boss", "I'll lose my position", "only I can do this") and decide on the facts, not on protecting that label.
+- **Take back the remote** – List who you've let switch your mood (boss, critics, likes) and stop handing them the buttons.
+- **Moderation, not extremes** (Gītā 6.16–17; the vīṇā string) – Too tight snaps, too loose makes no music: keep food, sleep, work and rest moderate.
 
 Serious or ongoing distress: encourage talking to a trusted person or professional.

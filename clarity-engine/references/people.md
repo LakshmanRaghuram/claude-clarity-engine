@@ -6,6 +6,7 @@
 - **Active listening** – Reflect back what you heard before responding.
 - **"I" statements** – Speak about your experience, not their character.
 - **Socratic questioning** – Guide with questions rather than telling.
+- **Validate, then prescribe** (Kṛṣṇa to Arjuna, Gītā 6.34–35) – Agree fully with the real difficulty first; offer the fix only after that.
 - **Principled negotiation** (Fisher & Ury, Getting to Yes) – Separate people from problem; interests over positions; know your BATNA.
 - **Tactical empathy** (Chris Voss) – Label their emotions; ask "how" and "what" questions.
 - **Influence principles** (Robert Cialdini) – Reciprocity, commitment, social proof, liking, authority, scarcity, unity (use ethically).
